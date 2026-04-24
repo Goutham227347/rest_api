@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: bfhl-backend
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: USER_ID
+        sync: false
+      - key: EMAIL_ID
+        sync: false
+      - key: COLLEGE_ROLL
+        sync: false
+  - type: web
+    name: bfhl-frontend
+    env: static
+    rootDir: frontend
+    buildCommand: "true"
+    publishDir: ./
