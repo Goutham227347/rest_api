@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hierarchy Builder</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="wrapper">
+      <section class="panel input-panel">
+        <h1>Hierarchy Builder</h1>
+        <p class="subtitle">
+          Paste one edge per line (like <code>A->B</code>). I will send it to
+          <code>/bfhl</code> and show the parsed structure.
+        </p>
+
+        <label for="edgesInput" class="label">Edge list</label>
+        <textarea id="edgesInput" spellcheck="false">A->B
+A->C
+B->D
+A->C
+X->Y
+hello</textarea>
+
+        <div class="actions">
+          <button id="submitBtn">Run API</button>
+          <button id="clearBtn" class="ghost">Clear</button>
+        </div>
+
+        <label for="apiBase" class="label">Backend URL</label>
+        <input id="apiBase" value="http://localhost:3000" />
+        <p id="statusMessage" class="status"></p>
+      </section>
+
+      <section class="panel output-panel">
+        <h2>Response</h2>
+        <div id="responseRoot" class="response-root">
+          <p class="hint">Response cards will appear here after submit.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

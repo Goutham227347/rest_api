@@ -1,0 +1,21 @@
+{
+  "name": "bfhl-backend",
+  "version": "1.0.0",
+  "description": "BFHL hierarchy API for coding challenge",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "tree",
+    "bfhl"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
